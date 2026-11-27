@@ -1,0 +1,179 @@
+PassengerId,Actual,ID3,RF-ID3,C4.5,RF-C4.5
+26,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+619,Survived,Survived,Survived,Survived,Survived
+714,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+713,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+84,Not Survived,Survived,Not Survived,Survived,Not Survived
+144,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+586,Survived,Survived,Survived,Survived,Survived
+117,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+739,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+639,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+260,Survived,Survived,Survived,Survived,Survived
+332,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+101,Not Survived,Survived,Not Survived,Survived,Not Survived
+523,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+741,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+121,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+316,Survived,Survived,Not Survived,Survived,Not Survived
+383,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+861,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+449,Survived,Survived,Survived,Not Survived,Survived
+696,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+37,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+52,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+116,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+388,Survived,Survived,Survived,Survived,Survived
+423,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+8,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+547,Survived,Survived,Survived,Survived,Survived
+391,Survived,Survived,Not Survived,Not Survived,Survived
+313,Not Survived,Survived,Survived,Survived,Survived
+62,Survived,Survived,Survived,Survived,Survived
+789,Survived,Survived,Not Survived,Survived,Not Survived
+396,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+514,Survived,Survived,Survived,Survived,Survived
+39,Not Survived,Survived,Not Survived,Not Survived,Not Survived
+730,Not Survived,Survived,Not Survived,Survived,Not Survived
+711,Survived,Survived,Survived,Survived,Survived
+446,Survived,Not Survived,Survived,Survived,Survived
+764,Survived,Not Survived,Survived,Survived,Survived
+553,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+345,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+715,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+802,Survived,Survived,Survived,Survived,Survived
+132,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+351,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+237,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+725,Survived,Not Survived,Survived,Not Survived,Survived
+99,Survived,Survived,Survived,Survived,Survived
+286,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+799,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+357,Survived,Survived,Survived,Survived,Survived
+56,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+596,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+83,Survived,Survived,Survived,Survived,Survived
+306,Survived,Survived,Survived,Survived,Not Survived
+497,Survived,Survived,Survived,Survived,Survived
+798,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+331,Survived,Survived,Survived,Not Survived,Survived
+207,Not Survived,Not Survived,Not Survived,Survived,Not Survived
+576,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+743,Survived,Survived,Survived,Survived,Survived
+590,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+200,Not Survived,Survived,Survived,Survived,Survived
+708,Survived,Not Survived,Not Survived,Survived,Not Survived
+128,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+786,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+409,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+735,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+67,Survived,Survived,Survived,Survived,Survived
+882,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+746,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+728,Survived,Survived,Survived,Survived,Survived
+372,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+705,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+533,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+772,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+152,Survived,Survived,Survived,Survived,Survived
+767,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+717,Survived,Survived,Survived,Survived,Survived
+502,Not Survived,Survived,Not Survived,Not Survived,Survived
+871,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+151,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+231,Survived,Survived,Survived,Survived,Survived
+172,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+22,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+401,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+136,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+552,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+881,Survived,Survived,Survived,Survived,Survived
+3,Survived,Survived,Not Survived,Survived,Not Survived
+254,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+225,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+155,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+87,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+242,Survived,Survived,Survived,Not Survived,Survived
+455,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+325,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+232,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+381,Survived,Survived,Survived,Survived,Survived
+395,Survived,Survived,Survived,Not Survived,Survived
+89,Survived,Survived,Survived,Survived,Survived
+153,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+702,Survived,Survived,Not Survived,Survived,Survived
+807,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+7,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+428,Survived,Survived,Survived,Survived,Survived
+249,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+836,Survived,Survived,Survived,Survived,Survived
+12,Survived,Survived,Survived,Survived,Survived
+887,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+762,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+817,Not Survived,Survived,Not Survived,Survived,Not Survived
+129,Survived,Not Survived,Survived,Not Survived,Survived
+812,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+30,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+277,Not Survived,Survived,Not Survived,Not Survived,Not Survived
+416,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+790,Not Survived,Survived,Not Survived,Not Survived,Not Survived
+10,Survived,Survived,Survived,Survived,Survived
+335,Survived,Survived,Survived,Survived,Survived
+480,Survived,Not Survived,Not Survived,Not Survived,Survived
+592,Survived,Survived,Survived,Survived,Survived
+92,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+692,Survived,Not Survived,Not Survived,Not Survived,Survived
+282,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+194,Survived,Survived,Survived,Survived,Survived
+97,Not Survived,Survived,Not Survived,Not Survived,Not Survived
+694,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+430,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+577,Survived,Survived,Survived,Survived,Survived
+824,Survived,Not Survived,Not Survived,Not Survived,Survived
+465,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+322,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+299,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+305,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+434,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+774,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+337,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+797,Survived,Survived,Survived,Survived,Survived
+631,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+425,Not Survived,Survived,Survived,Not Survived,Not Survived
+650,Survived,Survived,Not Survived,Survived,Not Survived
+754,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+290,Survived,Survived,Not Survived,Not Survived,Survived
+662,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+755,Survived,Survived,Survived,Survived,Survived
+240,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+108,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+170,Not Survived,Survived,Not Survived,Not Survived,Not Survived
+855,Not Survived,Survived,Survived,Survived,Survived
+202,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+320,Survived,Survived,Survived,Survived,Survived
+31,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+568,Not Survived,Survived,Not Survived,Not Survived,Not Survived
+405,Not Survived,Survived,Not Survived,Not Survived,Not Survived
+180,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+120,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+410,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+181,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+660,Not Survived,Survived,Not Survived,Not Survived,Survived
+36,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+821,Survived,Survived,Survived,Survived,Survived
+531,Survived,Survived,Survived,Survived,Survived
+46,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+787,Survived,Not Survived,Not Survived,Survived,Not Survived
+445,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+888,Survived,Survived,Survived,Survived,Survived
+347,Survived,Survived,Survived,Survived,Survived
+289,Survived,Not Survived,Not Survived,Not Survived,Not Survived
+698,Survived,Survived,Survived,Survived,Survived
+851,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+327,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+233,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+269,Survived,Survived,Survived,Survived,Survived
+157,Survived,Survived,Survived,Survived,Survived
+29,Survived,Survived,Survived,Survived,Survived
+723,Not Survived,Not Survived,Not Survived,Not Survived,Not Survived
+889,Not Survived,Survived,Not Survived,Not Survived,Not Survived
