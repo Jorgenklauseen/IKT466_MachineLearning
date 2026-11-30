@@ -10,8 +10,6 @@ FOLDER = Path(__file__).parent
 
 
 
-# Shared building blocks
-
 def entropy(counts):
     counts = np.asarray(counts, dtype=float)
     p = counts / counts.sum(axis=-1, keepdims=True)
@@ -204,10 +202,8 @@ class RandomForest:
         return (votes.mean(axis=0) > 0.5).astype(int)
 
 
-# Data and evaluation
+
 def discretize(X, X_train):
-    """Make every feature categorical for ID3: Age and Fare are binned on the
-    training quartiles and missing values become their own category."""
     X = X.copy()
     for col in ["Age", "Fare"]:
         edges = X_train[col].quantile([0.25, 0.5, 0.75]).to_numpy()
@@ -229,7 +225,6 @@ def evaluate(y_true, y_pred):
 
 
 def run(data, seed):
-    """Train and evaluate all four models on one random train/test split."""
     X, y = data[FEATURES], data["Survived"].to_numpy()
 
     # 80/20 train/test split; a quarter of the training data is held out for pruning.

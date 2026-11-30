@@ -8,7 +8,6 @@ from sklearn.datasets import fetch_20newsgroups
 import random
 
 def split_data(texts, labels, val_size=0.2, seed=42):
-    """Stratified split: every class gets the same train/val ratio."""
     rng = random.Random(seed)
     train_idx, val_idx = [], []
     for c in sorted(set(labels)):
@@ -86,18 +85,15 @@ yourself yourselves
 
 
 def tokenize_raw(text):
-    """Minimal tokenization: just split on whitespace."""
     return text.split()
 
 def tokenize_clean(text):
-    """Lowercase, strip punctuation/numbers, remove stopwords."""
     text = text.lower().replace("'", "")
     text = re.sub(r"[^a-z\s]", " ", text)  # remove punctuation and digits
     tokens = [t for t in text.split() if t not in STOPWORDS and len(t) > 1]
     return tokens
 
 def evaluate(y_true, y_pred):
-    """Accuracy and macro-averaged precision/recall/F1 (unweighted mean over classes)."""
     correct = sum(1 for t, p in zip(y_true, y_pred) if t == p)
     acc = correct / len(y_true)
 
@@ -152,12 +148,10 @@ def accuracies_over_seeds(texts, labels, tokenizer, val_size, seeds=SEEDS, alpha
 
 
 def summarize(accs):
-    # statistics.stdev is the sample standard deviation (divides by n - 1)
     return (f"mean={statistics.mean(accs):.4f}  std={statistics.stdev(accs):.4f}  "
             f"min={min(accs):.4f}  max={max(accs):.4f}")
 
 def top_words(model, c, n=10, min_count=10):
-    """Words most typical for class c compared to the strongest other class."""
     others = [o for o in model["classes"] if o != c]
 
     def log_p(cls, w):
@@ -169,7 +163,6 @@ def top_words(model, c, n=10, min_count=10):
 
 
 def sanity_check():
-    """Tiny weather example from the lecture: Sunny should give 'No'."""
     docs = [["Sunny"], ["Sunny"], ["Overcast"], ["Rainy"], ["Sunny"]]
     labels = ["No", "Yes", "Yes", "Yes", "No"]
     model = train_nb(docs, labels, alpha=1.0)

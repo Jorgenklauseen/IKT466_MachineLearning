@@ -17,8 +17,8 @@ LEARNING_RATE = 0.001
 
 def load_mnist():
     transform = transforms.Compose([
-        transforms.ToTensor(),                       # pixels 0-255 -> 0-1, shape 1 x 28 x 28
-        transforms.Normalize((0.1307,), (0.3081,)),  # mean and std of the MNIST training set
+        transforms.ToTensor(),                       
+        transforms.Normalize((0.1307,), (0.3081,)),  
     ])
     train_set = datasets.MNIST(HERE / "data", train=True, download=True, transform=transform)
     test_set = datasets.MNIST(HERE / "data", train=False, download=True, transform=transform)
@@ -32,10 +32,10 @@ class MLP(nn.Module):
     def __init__(self):
         super().__init__()
         self.net = nn.Sequential(
-            nn.Flatten(),              # 1 x 28 x 28 -> 784
+            nn.Flatten(),              
             nn.Linear(784, 128),
             nn.ReLU(),
-            nn.Linear(128, 10),        # 10 logits, one per digit
+            nn.Linear(128, 10),        
         )
 
     def forward(self, x):
@@ -43,20 +43,19 @@ class MLP(nn.Module):
 
 
 class CNN(nn.Module):
-    """Model B: conv layers + linear head (the small MNIST CNN from the slides)."""
     def __init__(self):
         super().__init__()
         self.features = nn.Sequential(
-            nn.Conv2d(1, 8, kernel_size=3, padding=1),   # 1 x 28 x 28 -> 8 x 28 x 28
+            nn.Conv2d(1, 8, kernel_size=3, padding=1),   
             nn.ReLU(),
-            nn.MaxPool2d(2),                             # -> 8 x 14 x 14
-            nn.Conv2d(8, 16, kernel_size=3, padding=1),  # -> 16 x 14 x 14
+            nn.MaxPool2d(2),                             
+            nn.Conv2d(8, 16, kernel_size=3, padding=1),  
             nn.ReLU(),
-            nn.MaxPool2d(2),                             # -> 16 x 7 x 7
+            nn.MaxPool2d(2),                             
         )
         self.head = nn.Sequential(
-            nn.Flatten(),                                # -> 784
-            nn.Linear(16 * 7 * 7, 10),                   # 10 logits
+            nn.Flatten(),                                
+            nn.Linear(16 * 7 * 7, 10),                   
         )
 
     def forward(self, x):
@@ -67,14 +66,11 @@ def count_parameters(model):
     return sum(p.numel() for p in model.parameters() if p.requires_grad)
 
 
-# =============================================================
 # 3. TRAINING AND EVALUATION
-# =============================================================
-
 def evaluate(model, loader):
-    model.eval()                 # evaluation mode
+    model.eval()                 
     correct = 0
-    with torch.no_grad():        # no gradients needed when only testing
+    with torch.no_grad():        
         for images, labels in loader:
             predictions = model(images).argmax(dim=1)
             correct += (predictions == labels).sum().item()
@@ -82,7 +78,6 @@ def evaluate(model, loader):
 
 
 def train(model, train_loader):
-    # Same optimizer, learning rate and number of epochs for both models
     optimizer = torch.optim.Adam(model.parameters(), lr=LEARNING_RATE)
     loss_fn = nn.CrossEntropyLoss()
 
@@ -94,11 +89,11 @@ def train(model, train_loader):
         total_loss, correct = 0.0, 0
 
         for images, labels in train_loader:
-            optimizer.zero_grad()            # reset gradients from the last step
-            logits = model(images)           # forward pass
-            loss = loss_fn(logits, labels)   # loss
-            loss.backward()                  # backpropagation
-            optimizer.step()                 # update the weights
+            optimizer.zero_grad()            
+            logits = model(images)           
+            loss = loss_fn(logits, labels)   
+            loss.backward()                  
+            optimizer.step()                 
 
             total_loss += loss.item() * len(labels)
             correct += (logits.argmax(dim=1) == labels).sum().item()
@@ -114,9 +109,6 @@ def train(model, train_loader):
     return history
 
 
-# =============================================================
-# 4. REPORT AND PLOT
-# =============================================================
 
 def plot_curves(results):
     epochs = range(1, EPOCHS + 1)

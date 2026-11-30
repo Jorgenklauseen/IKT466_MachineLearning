@@ -59,7 +59,6 @@ def check(name, result, expected):
     print(f"{name}: {result:.4f}  (expected {expected:.4f})  {status}")
 
 def test_fixed_weights():
-    # The numbers are chosen so the answer can be calculated by hand.
     print("--- Test: single neuron (example from the slides) ---")
     x_test = np.array([1, 0, 1])
     w_test = np.array([-0.1, 0.2, -0.2])

@@ -107,6 +107,7 @@ def plot_results(k_values, train_results, val_results):
     ax1.set_title("Accuracy vs K")
     ax1.set_xlabel("K")
     ax1.set_ylabel("Accuracy")
+    ax1.grid()
     ax1.legend()
 
     ax2.plot(k_values, [r["mse"] for r in train_results], marker="o", label="Train")
@@ -114,6 +115,7 @@ def plot_results(k_values, train_results, val_results):
     ax2.set_title("Loss (MSE) vs K")
     ax2.set_xlabel("K")
     ax2.set_ylabel("MSE")
+    ax2.grid()
     ax2.legend()
 
     plt.tight_layout()

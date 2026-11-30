@@ -27,7 +27,6 @@ def zscore(X_train, X_test):
 
 
 def train_test_split(X, y, test_size=0.2, seed=42):
-    # Shuffle first: the file has all cp rows first and all im rows last
     rng = np.random.default_rng(seed)
     idx = rng.permutation(len(X))
     n_test = int(len(X) * test_size)
@@ -43,13 +42,12 @@ def relu(z):
     return np.maximum(0, z)
 
 
-# Derivatives of the activations, needed in the backward pass
 def sigmoid_derivative(z):
     s = sigmoid(z)
     return s * (1 - s)
 
 def relu_derivative(z):
-    return (z > 0).astype(float)  # 1 if z > 0, else 0
+    return (z > 0).astype(float)  
 
 DERIVATIVE = {sigmoid: sigmoid_derivative, relu: relu_derivative}
 
